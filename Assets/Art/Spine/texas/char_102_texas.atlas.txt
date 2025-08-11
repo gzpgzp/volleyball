@@ -1,0 +1,356 @@
+
+char_102_texas.png
+size: 740,94
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+F_B_Cape
+  rotate: true
+  xy: 491, 50
+  size: 42, 22
+  orig: 42, 22
+  offset: 0, 0
+  index: -1
+F_B_Hair
+  rotate: false
+  xy: 91, 6
+  size: 93, 86
+  orig: 104, 91
+  offset: 5, 5
+  index: -1
+F_B_Hair_B
+  rotate: true
+  xy: 2, 2
+  size: 90, 87
+  orig: 96, 87
+  offset: 6, 0
+  index: -1
+F_Bag
+  rotate: false
+  xy: 569, 10
+  size: 17, 39
+  orig: 17, 39
+  offset: 0, 0
+  index: -1
+F_Belt
+  rotate: false
+  xy: 426, 48
+  size: 36, 44
+  orig: 36, 44
+  offset: 0, 0
+  index: -1
+F_Cape
+  rotate: true
+  xy: 547, 51
+  size: 41, 23
+  orig: 41, 23
+  offset: 0, 0
+  index: -1
+F_Chest
+  rotate: true
+  xy: 648, 63
+  size: 29, 22
+  orig: 29, 22
+  offset: 0, 0
+  index: -1
+F_F_Hair
+  rotate: false
+  xy: 540, 8
+  size: 27, 41
+  orig: 27, 41
+  offset: 0, 0
+  index: -1
+F_Head
+  rotate: false
+  xy: 235, 30
+  size: 62, 62
+  orig: 62, 62
+  offset: 0, 0
+  index: -1
+F_Hip
+  rotate: true
+  xy: 373, 2
+  size: 38, 17
+  orig: 38, 17
+  offset: 0, 0
+  index: -1
+F_IDcard
+  rotate: false
+  xy: 211, 2
+  size: 10, 9
+  orig: 10, 9
+  offset: 0, 0
+  index: -1
+F_L_Arm
+  rotate: false
+  xy: 662, 34
+  size: 19, 27
+  orig: 19, 27
+  offset: 0, 0
+  index: -1
+F_L_Box
+  rotate: true
+  xy: 392, 2
+  size: 39, 36
+  orig: 39, 36
+  offset: 0, 0
+  index: -1
+F_L_Calf
+  rotate: false
+  xy: 339, 42
+  size: 35, 50
+  orig: 35, 50
+  offset: 0, 0
+  index: -1
+F_L_Ear
+  rotate: false
+  xy: 588, 22
+  size: 28, 33
+  orig: 28, 33
+  offset: 0, 0
+  index: -1
+F_L_Eye
+  rotate: true
+  xy: 604, 4
+  size: 16, 20
+  orig: 16, 20
+  offset: 0, 0
+  index: -1
+F_L_Eye_Close
+  rotate: true
+  xy: 707, 29
+  size: 16, 11
+  orig: 38, 25
+  offset: 22, 3
+  index: -1
+F_L_Eyebrow
+  rotate: false
+  xy: 186, 3
+  size: 13, 5
+  orig: 13, 5
+  offset: 0, 0
+  index: -1
+F_L_Finger_A
+  rotate: true
+  xy: 684, 15
+  size: 23, 21
+  orig: 24, 21
+  offset: 0, 0
+  index: -1
+F_L_Finger_B
+  rotate: true
+  xy: 588, 2
+  size: 18, 14
+  orig: 18, 14
+  offset: 0, 0
+  index: -1
+F_L_Foot
+  rotate: true
+  xy: 598, 59
+  size: 33, 23
+  orig: 33, 23
+  offset: 0, 0
+  index: -1
+F_L_Forearm
+  rotate: true
+  xy: 672, 67
+  size: 25, 23
+  orig: 25, 23
+  offset: 0, 0
+  index: -1
+F_L_Hair
+  rotate: false
+  xy: 211, 13
+  size: 22, 79
+  orig: 22, 79
+  offset: 0, 0
+  index: -1
+F_L_Hand_A
+  rotate: true
+  xy: 683, 40
+  size: 25, 22
+  orig: 25, 22
+  offset: 0, 0
+  index: -1
+F_L_Hand_B
+  rotate: false
+  xy: 626, 2
+  size: 27, 21
+  orig: 27, 21
+  offset: 0, 0
+  index: -1
+F_L_Leg
+  rotate: false
+  xy: 340, 2
+  size: 31, 38
+  orig: 31, 38
+  offset: 0, 0
+  index: -1
+F_Mouth
+  rotate: true
+  xy: 201, 4
+  size: 4, 3
+  orig: 5, 3
+  offset: 0, 0
+  index: -1
+F_R_Arm
+  rotate: false
+  xy: 655, 2
+  size: 27, 28
+  orig: 27, 28
+  offset: 0, 0
+  index: -1
+F_R_Calf
+  rotate: false
+  xy: 299, 41
+  size: 38, 51
+  orig: 40, 51
+  offset: 2, 0
+  index: -1
+F_R_Ear
+  rotate: false
+  xy: 464, 50
+  size: 25, 42
+  orig: 25, 42
+  offset: 0, 0
+  index: -1
+F_R_Eye
+  rotate: true
+  xy: 623, 60
+  size: 32, 23
+  orig: 32, 32
+  offset: 0, 0
+  index: -1
+F_R_Eye_Close
+  rotate: true
+  xy: 650, 32
+  size: 29, 10
+  orig: 29, 10
+  offset: 0, 0
+  index: -1
+F_R_Eyebrow
+  rotate: false
+  xy: 223, 4
+  size: 22, 7
+  orig: 23, 7
+  offset: 0, 0
+  index: -1
+F_R_Finger
+  rotate: true
+  xy: 720, 31
+  size: 14, 12
+  orig: 14, 12
+  offset: 0, 0
+  index: -1
+F_R_Finger_1
+  rotate: true
+  xy: 684, 2
+  size: 11, 21
+  orig: 11, 21
+  offset: 0, 0
+  index: -1
+F_R_Finger_2
+  rotate: false
+  xy: 725, 61
+  size: 13, 13
+  orig: 13, 13
+  offset: 0, 0
+  index: -1
+F_R_Finger_3
+  rotate: true
+  xy: 719, 76
+  size: 16, 15
+  orig: 16, 15
+  offset: 0, 0
+  index: -1
+F_R_Finger_4
+  rotate: true
+  xy: 707, 13
+  size: 14, 13
+  orig: 14, 13
+  offset: 0, 0
+  index: -1
+F_R_Finger_5
+  rotate: false
+  xy: 725, 48
+  size: 11, 11
+  orig: 12, 13
+  offset: 1, 2
+  index: -1
+F_R_Foot
+  rotate: true
+  xy: 572, 57
+  size: 35, 24
+  orig: 35, 24
+  offset: 0, 0
+  index: -1
+F_R_Forearm
+  rotate: false
+  xy: 276, 2
+  size: 26, 26
+  orig: 26, 30
+  offset: 0, 0
+  index: -1
+F_R_Hair
+  rotate: false
+  xy: 186, 10
+  size: 23, 82
+  orig: 23, 82
+  offset: 0, 0
+  index: -1
+F_R_Hand_A
+  rotate: false
+  xy: 247, 2
+  size: 27, 26
+  orig: 27, 26
+  offset: 0, 0
+  index: -1
+F_R_Hand_B
+  rotate: true
+  xy: 618, 25
+  size: 32, 30
+  orig: 32, 30
+  offset: 0, 0
+  index: -1
+F_R_Hand_C
+  rotate: true
+  xy: 697, 68
+  size: 24, 20
+  orig: 31, 20
+  offset: 7, 0
+  index: -1
+F_R_Leg
+  rotate: false
+  xy: 515, 51
+  size: 30, 41
+  orig: 30, 41
+  offset: 0, 0
+  index: -1
+F_Tail
+  rotate: true
+  xy: 376, 43
+  size: 49, 48
+  orig: 49, 48
+  offset: 0, 0
+  index: -1
+F_Waist
+  rotate: true
+  xy: 304, 2
+  size: 37, 34
+  orig: 37, 34
+  offset: 0, 0
+  index: -1
+F_Weapon
+  rotate: false
+  xy: 430, 4
+  size: 108, 42
+  orig: 108, 42
+  offset: 0, 0
+  index: -1
+F_pocky
+  rotate: true
+  xy: 707, 47
+  size: 19, 16
+  orig: 19, 16
+  offset: 0, 0
+  index: -1
